@@ -226,7 +226,7 @@ export default function PropertyDevelopmentPage() {
               Zealand property advertising laws.
             </p>
             <p className="venture-page-proposal">
-              Proposal by Torbjorn and Fabienne Olausson
+              Proposal by Torbjorn and Dr. Fabienne Olausson
             </p>
           </div>
         </section>

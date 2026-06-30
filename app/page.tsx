@@ -66,25 +66,33 @@ export default function Home() {
                 </p>
               </article>
               <article className="venture-row">
-                <h3>Angel Investment</h3>
+                <h3>
+                  <Link href="/angel-investment">Angel Investment</Link>
+                </h3>
                 <p>
                   Early-stage capital for visionary founders building the ventures of tomorrow.
                 </p>
               </article>
               <article className="venture-row">
-                <h3>Publishing</h3>
+                <h3>
+                  <Link href="/publishing">Publishing</Link>
+                </h3>
                 <p>
                   Amplifying stories and ideas that inspire, educate, and transform perspectives.
                 </p>
               </article>
               <article className="venture-row">
-                <h3>Workshops</h3>
+                <h3>
+                  <Link href="/workshops">Workshops</Link>
+                </h3>
                 <p>
                   Curated experiences that unlock potential and ignite entrepreneurial thinking.
                 </p>
               </article>
               <article className="venture-row">
-                <h3>Jewellery</h3>
+                <h3>
+                  <Link href="/jewellery">Jewellery</Link>
+                </h3>
                 <p>
                   Artisan craftsmanship that celebrates beauty, heritage, and timeless design.
                 </p>

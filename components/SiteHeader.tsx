@@ -1,25 +1,39 @@
 "use client";
 
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 const navItems = [
-  { href: "#philosophy", label: "Philosophy" },
-  { href: "#ventures", label: "Ventures" },
-  { href: "#purpose", label: "Purpose" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#philosophy", label: "Philosophy", id: "philosophy" },
+  { href: "/#ventures", label: "Ventures", id: "ventures" },
+  { href: "/#purpose", label: "Purpose", id: "purpose" },
+  { href: "/#contact", label: "Contact", id: "contact" },
 ];
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   const closeMenu = () => {
     setMenuOpen(false);
   };
 
+  const handleNavClick = (
+    event: React.MouseEvent<HTMLAnchorElement>,
+    sectionId: string
+  ) => {
+    closeMenu();
+    if (pathname === "/") {
+      event.preventDefault();
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <header className="site-header">
       <nav className="nav container">
-        <a href="#hero" className="brand" aria-label="Toff home">
+        <Link href="/" className="brand" aria-label="Toff home" onClick={closeMenu}>
           <img
             src="/assets/logo-navbar.png"
             alt=""
@@ -27,7 +41,7 @@ export function SiteHeader() {
             aria-hidden="true"
           />
           <span className="sr-only">Toff home</span>
-        </a>
+        </Link>
         <button
           type="button"
           className="nav-toggle"
@@ -41,9 +55,9 @@ export function SiteHeader() {
         <ul className={`nav-links${menuOpen ? " open" : ""}`}>
           {navItems.map((item) => (
             <li key={item.href}>
-              <a href={item.href} onClick={closeMenu}>
+              <Link href={item.href} onClick={(event) => handleNavClick(event, item.id)}>
                 {item.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

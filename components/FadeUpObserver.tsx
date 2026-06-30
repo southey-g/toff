@@ -1,9 +1,19 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 export function FadeUpObserver() {
+  const pathname = usePathname();
+
   useEffect(() => {
+    const hash = window.location.hash.slice(1);
+    if (pathname === "/" && hash) {
+      requestAnimationFrame(() => {
+        document.getElementById(hash)?.scrollIntoView({ behavior: "smooth" });
+      });
+    }
+
     const revealItems = document.querySelectorAll(".fade-up");
     const observer = new IntersectionObserver(
       (entries) => {
@@ -22,7 +32,7 @@ export function FadeUpObserver() {
 
     revealItems.forEach((item) => observer.observe(item));
     return () => observer.disconnect();
-  }, []);
+  }, [pathname]);
 
   return null;
 }
