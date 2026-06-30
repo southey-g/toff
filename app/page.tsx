@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home() {
   return (
     <>
@@ -55,7 +57,9 @@ export default function Home() {
 
             <div className="ventures-list">
               <article className="venture-row">
-                <h3>Property Development</h3>
+                <h3>
+                  <Link href="/property-development">Property Development</Link>
+                </h3>
                 <p>
                   Strategic land and property ventures that shape communities and build lasting
                   value.
@@ -152,7 +156,7 @@ export default function Home() {
                 <a href="mailto:toby@tofftrading.com">toby@tofftrading.com</a>
               </div>
               <div>
-                <p className="label">Fabienne Olausson</p>
+                <p className="label">Dr. Fabienne Olausson</p>
                 <a href="tel:+64226551302">+64 22 655 1302</a>
                 <a href="mailto:fabienne@tofftrading.com">fabienne@tofftrading.com</a>
               </div>
