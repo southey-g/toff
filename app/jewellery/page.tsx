@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Jewellery | Toff Trading Trust",
+  title: "Jewellery | Toff",
   description:
     "Toff Jewellery offers a refined collection of bespoke luxury diamond jewellery, rare coloured diamonds, and custom-designed pieces crafted with exclusivity and timeless beauty.",
 };
@@ -32,8 +32,8 @@ export default function JewelleryPage() {
           <div className="container split fade-up">
             <div className="split-left philosophy-image-wrap">
               <img
-                src="/assets/purpose-texture.png"
-                alt="Textured surface representing refined craftsmanship and enduring beauty"
+                src="/assets/ventures/jewellery-collections.png"
+                alt="Elegant solitaire diamond ring on silk — refined luxury craftsmanship"
                 className="philosophy-image"
               />
             </div>
@@ -135,8 +135,8 @@ export default function JewelleryPage() {
             </div>
             <div className="split-right philosophy-image-wrap">
               <img
-                src="/assets/philosophy-arch.png"
-                alt="Architectural minimalism representing timeless elegance and artistry"
+                src="/assets/ventures/jewellery-bespoke.png"
+                alt="Artisan crafting a bespoke diamond ring by hand"
                 className="philosophy-image"
               />
             </div>
@@ -174,7 +174,7 @@ export default function JewelleryPage() {
       <footer className="site-footer">
         <div className="container center">
           <img src="/assets/logo-seal.png" alt="Toff logo seal" className="footer-logo" />
-          <p className="footer-title">TOFF TRADING TRUST</p>
+          <p className="footer-title">TOFF</p>
           <p className="footer-tagline">Entrepreneurship Redefined</p>
           <p className="footer-copy">&copy; 2026</p>
         </div>

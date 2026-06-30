@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Workshops & Personality Conferences | Toff Trading Trust",
+  title: "Workshops & Personality Conferences | Toff",
   description:
     "Toff Ventures delivers transformational self-development workshops for individuals, entrepreneurs, leaders, teenagers, and corporate teams — combining the iDNA personality framework with practical growth strategies.",
 };
@@ -64,8 +64,8 @@ export default function WorkshopsPage() {
           <div className="container split fade-up">
             <div className="split-left philosophy-image-wrap">
               <img
-                src="/assets/purpose-texture.png"
-                alt="Textured surface representing depth and personal growth"
+                src="/assets/ventures/workshops-approach.png"
+                alt="Workshop participants engaged in personality profiling and self-development"
                 className="philosophy-image"
               />
             </div>
@@ -130,8 +130,8 @@ export default function WorkshopsPage() {
             </div>
             <div className="split-right philosophy-image-wrap">
               <img
-                src="/assets/approach-ocean.png"
-                alt="Coastal landscape representing growth and possibility"
+                src="/assets/ventures/workshops-teens.png"
+                alt="Teenager looking toward a bright horizon, symbolizing career guidance and confidence"
                 className="philosophy-image"
               />
             </div>
@@ -154,13 +154,15 @@ export default function WorkshopsPage() {
 
         <section className="section section-light venture-page-content">
           <div className="container fade-up">
-            <p className="eyebrow dark">Our Services</p>
-            <h2>Formats designed for every need.</h2>
-            <p className="lead narrow">
-              Our services include one-on-one consultations, small group sessions, corporate
-              training events, large workshops, and personality conferences designed to inspire
-              growth, connection, and empowerment.
-            </p>
+            <div className="philosophy-copy">
+              <p className="eyebrow dark">Our Services</p>
+              <h2>Formats designed for every need.</h2>
+              <p>
+                Our services include one-on-one consultations, small group sessions, corporate
+                training events, large workshops, and personality conferences designed to inspire
+                growth, connection, and empowerment.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -192,7 +194,7 @@ export default function WorkshopsPage() {
       <footer className="site-footer">
         <div className="container center">
           <img src="/assets/logo-seal.png" alt="Toff logo seal" className="footer-logo" />
-          <p className="footer-title">TOFF TRADING TRUST</p>
+          <p className="footer-title">TOFF</p>
           <p className="footer-tagline">Entrepreneurship Redefined</p>
           <p className="footer-copy">&copy; 2026</p>
         </div>

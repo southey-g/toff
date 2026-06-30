@@ -3,7 +3,7 @@ import Link from "next/link";
 import { MokauBrochureGallery } from "@/components/MokauBrochureGallery";
 
 export const metadata: Metadata = {
-  title: "Mokau Coastal Estate | Toff Trading Trust",
+  title: "Mokau Coastal Estate | Toff",
   description:
     "A rare 18-hectare off-grid coastal lifestyle development on New Zealand's west coast — 44 sea view sections shaped by sustainability, nature, and lasting environmental stewardship.",
 };
@@ -37,8 +37,8 @@ export default function PropertyDevelopmentPage() {
           <div className="container split fade-up">
             <div className="split-left philosophy-image-wrap">
               <img
-                src="/assets/coastline-feature.png"
-                alt="Coastal landscape at Mokau"
+                src="/assets/mokau/mokau-section-vision.png"
+                alt="Rolling green hills meeting the sea at sunset — the vision for Mokau Coastal Estate"
                 className="philosophy-image"
               />
             </div>
@@ -141,8 +141,8 @@ export default function PropertyDevelopmentPage() {
             </div>
             <div className="split-right philosophy-image-wrap">
               <img
-                src="/assets/visual-break-ocean.png"
-                alt="Ocean cliffs and rolling hills"
+                src="/assets/mokau/mokau-section-landscape.png"
+                alt="Native coastal valley with spring water and waterfall across 18 hectares"
                 className="philosophy-image"
               />
             </div>
@@ -235,7 +235,7 @@ export default function PropertyDevelopmentPage() {
       <footer className="site-footer">
         <div className="container center">
           <img src="/assets/logo-seal.png" alt="Toff logo seal" className="footer-logo" />
-          <p className="footer-title">TOFF TRADING TRUST</p>
+          <p className="footer-title">TOFF</p>
           <p className="footer-tagline">Entrepreneurship Redefined</p>
           <p className="footer-copy">&copy; 2026</p>
         </div>
