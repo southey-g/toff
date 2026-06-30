@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Angel Investment | Toff Trading Trust",
+  title: "Angel Investment | Toff",
   description:
     "Toff Ventures supports visionary founders through workshops, mentorship, and Angel Investment — backing purpose-driven ventures across property, education, technology, and beyond.",
 };
@@ -32,8 +32,8 @@ export default function AngelInvestmentPage() {
           <div className="container split fade-up">
             <div className="split-left philosophy-image-wrap">
               <img
-                src="/assets/philosophy-arch.png"
-                alt="Architectural minimalism representing vision and innovation"
+                src="/assets/ventures/angel-development.png"
+                alt="Entrepreneurs refining vision and business strategy through mentorship"
                 className="philosophy-image"
               />
             </div>
@@ -137,8 +137,8 @@ export default function AngelInvestmentPage() {
             </div>
             <div className="split-right philosophy-image-wrap">
               <img
-                src="/assets/approach-ocean.png"
-                alt="Coastal landscape representing growth and possibility"
+                src="/assets/ventures/angel-approach.png"
+                alt="Coastal horizon at golden hour symbolizing growth and long-term possibility"
                 className="philosophy-image"
               />
             </div>
@@ -170,7 +170,7 @@ export default function AngelInvestmentPage() {
       <footer className="site-footer">
         <div className="container center">
           <img src="/assets/logo-seal.png" alt="Toff logo seal" className="footer-logo" />
-          <p className="footer-title">TOFF TRADING TRUST</p>
+          <p className="footer-title">TOFF</p>
           <p className="footer-tagline">Entrepreneurship Redefined</p>
           <p className="footer-copy">&copy; 2026</p>
         </div>

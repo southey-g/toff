@@ -32,8 +32,8 @@ export default function Home() {
           <div className="container split fade-up">
             <div className="split-left philosophy-image-wrap">
               <img
-                src="/assets/philosophy-arch.png"
-                alt="Architectural minimalism"
+                src="/assets/home-philosophy.png"
+                alt="Modern architecture in golden light representing entrepreneurial vision"
                 className="philosophy-image"
               />
             </div>
@@ -42,7 +42,7 @@ export default function Home() {
               <h2>Entrepreneurship is more than business.</h2>
               <p>It is vision, courage, creativity, and heart.</p>
               <p>
-                At Toff Trading Trust, we build ventures that shape futures - and create impact
+                At Toff, we build ventures that shape futures - and create impact
                 that extends beyond profit.
               </p>
               <div className="divider gold philosophy-divider"></div>
@@ -104,8 +104,8 @@ export default function Home() {
         <section id="feature" className="section-dark approach-section">
           <div className="approach-visual">
             <img
-              src="/assets/coastline-feature.png"
-              alt="Dramatic coastline"
+              src="/assets/home-approach.png"
+              alt="Coastal hills at golden hour"
               className="approach-image"
             />
             <div className="approach-overlay"></div>
@@ -129,8 +129,8 @@ export default function Home() {
 
         <section className="visual-break" aria-hidden="true">
           <img
-            src="/assets/visual-break-ocean.png"
-            alt="Ocean cliffs landscape"
+            src="/assets/home-visual-break.png"
+            alt="Ocean coastline at golden hour"
             className="visual-break-image"
           />
           <div className="visual-break-overlay"></div>
@@ -138,7 +138,7 @@ export default function Home() {
 
         <section id="purpose" className="section section-dark purpose-section">
           <div className="purpose-bg" aria-hidden="true">
-            <img src="/assets/purpose-texture.png" alt="" className="purpose-bg-image" />
+            <img src="/assets/home-purpose.png" alt="" className="purpose-bg-image" />
           </div>
           <div className="container center fade-up purpose-content">
             <div className="purpose-line"></div>
@@ -176,7 +176,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="container center">
           <img src="/assets/logo-seal.png" alt="Toff logo seal" className="footer-logo" />
-          <p className="footer-title">TOFF TRADING TRUST</p>
+          <p className="footer-title">TOFF</p>
           <p className="footer-tagline">Entrepreneurship Redefined</p>
           <p className="footer-copy">&copy; 2026</p>
         </div>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Publishing | Toff Trading Trust",
+  title: "Publishing | Toff",
   description:
-    "Toff Trading publishes meaningful books and educational resources — from self-development and entrepreneurship to children's empowerment and the iDNA personality system.",
+    "Toff publishes meaningful books and educational resources — from self-development and entrepreneurship to children's empowerment and the iDNA personality system.",
 };
 
 export default function PublishingPage() {
@@ -17,11 +17,11 @@ export default function PublishingPage() {
               Core Areas
             </Link>
             <p className="eyebrow">Publishing</p>
-            <h1>Toff Trading</h1>
+            <h1>Toff Publishing</h1>
             <p className="venture-page-subtitle">Publishing</p>
             <div className="divider"></div>
             <p className="lead narrow">
-              At Toff Trading, we are passionate about publishing meaningful content that inspires
+              At Toff, we are passionate about publishing meaningful content that inspires
               growth, empowers individuals, and creates lasting impact. Our publishing division
               focuses on books and educational resources that encourage personal transformation,
               entrepreneurial thinking, and emotional empowerment.
@@ -33,8 +33,8 @@ export default function PublishingPage() {
           <div className="container split fade-up">
             <div className="split-left philosophy-image-wrap">
               <img
-                src="/assets/purpose-texture.png"
-                alt="Textured surface representing depth and personal growth"
+                src="/assets/ventures/publishing-mission.png"
+                alt="Books and educational resources for self-development and growth"
                 className="philosophy-image"
               />
             </div>
@@ -133,14 +133,14 @@ export default function PublishingPage() {
               </p>
               <div className="divider gold philosophy-divider"></div>
               <blockquote className="venture-page-quote dark">
-                &ldquo;At Toff Trading, we believe books have the power to shape minds, change
+                &ldquo;At Toff, we believe books have the power to shape minds, change
                 lives, and create meaningful conversations across generations.&rdquo;
               </blockquote>
             </div>
             <div className="split-right philosophy-image-wrap">
               <img
-                src="/assets/approach-ocean.png"
-                alt="Coastal landscape representing imagination and possibility"
+                src="/assets/ventures/publishing-children.png"
+                alt="Colourful children's books in a warm, imaginative reading space"
                 className="philosophy-image"
               />
             </div>
@@ -175,7 +175,7 @@ export default function PublishingPage() {
       <footer className="site-footer">
         <div className="container center">
           <img src="/assets/logo-seal.png" alt="Toff logo seal" className="footer-logo" />
-          <p className="footer-title">TOFF TRADING TRUST</p>
+          <p className="footer-title">TOFF</p>
           <p className="footer-tagline">Entrepreneurship Redefined</p>
           <p className="footer-copy">&copy; 2026</p>
         </div>

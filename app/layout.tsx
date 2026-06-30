@@ -17,9 +17,9 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Toff Trading Trust | Entrepreneurship Redefined",
+  title: "Toff | Entrepreneurship Redefined",
   description:
-    "Toff Trading Trust invests in ideas, people, and possibilities to create lasting impact through innovation and purpose.",
+    "Toff invests in ideas, people, and possibilities to create lasting impact through innovation and purpose.",
   icons: {
     icon: "/assets/favicon.png",
   },
