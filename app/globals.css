@@ -801,6 +801,11 @@ h3 {
   margin-inline: auto;
 }
 
+.venture-page-contact {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
 .venture-page-brochure {
   border-top: 1px solid rgba(143, 146, 152, 0.18);
 }
