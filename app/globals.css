@@ -448,6 +448,15 @@ h3 {
   line-height: 1.15;
 }
 
+.venture-row h3 a {
+  transition: color 300ms ease;
+}
+
+.venture-row h3 a:hover,
+.venture-row h3 a:focus-visible {
+  color: var(--deep-gold);
+}
+
 .venture-row p {
   width: min(100%, 23rem);
   font-size: 0.77rem;
@@ -680,6 +689,249 @@ h3 {
   color: var(--muted-silver);
 }
 
+.venture-page-hero {
+  padding: clamp(8rem, 14vw, 11rem) 0 clamp(5rem, 8vw, 7rem);
+  text-align: center;
+}
+
+.venture-page-back {
+  display: inline-block;
+  margin-bottom: 2rem;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted-silver);
+  transition: color 300ms ease;
+}
+
+.venture-page-back:hover,
+.venture-page-back:focus-visible {
+  color: var(--deep-gold);
+}
+
+.venture-page-hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+
+.venture-page-details-inner {
+  max-width: 920px;
+  text-align: center;
+}
+
+.venture-page-details-inner h2 {
+  margin-bottom: 3rem;
+}
+
+.venture-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  text-align: left;
+}
+
+.venture-page-grid h3 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  letter-spacing: 0.06em;
+}
+
+.venture-page-grid p {
+  font-size: 0.84rem;
+  line-height: 1.75;
+  color: rgba(184, 185, 189, 0.72);
+  font-weight: 300;
+}
+
+.venture-page-subtitle {
+  margin-top: 0.6rem;
+  font-size: clamp(0.72rem, 1.4vw, 0.84rem);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--deep-gold);
+}
+
+.venture-page-quote {
+  margin-top: 2rem;
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  line-height: 1.65;
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(241, 241, 239, 0.82);
+}
+
+.venture-page-quote.dark {
+  color: rgba(39, 39, 39, 0.72);
+}
+
+.venture-page-list {
+  margin-top: 1.4rem;
+  padding-left: 1.1rem;
+  list-style: none;
+}
+
+.venture-page-list li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  font-weight: 300;
+  color: rgba(39, 39, 39, 0.78);
+}
+
+.venture-page-list li + li {
+  margin-top: 0.65rem;
+}
+
+.venture-page-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 50%;
+  background: var(--deep-gold);
+}
+
+.venture-page-details .venture-page-quote {
+  margin-top: 3rem;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.venture-page-brochure {
+  border-top: 1px solid rgba(143, 146, 152, 0.18);
+}
+
+.venture-brochure-lead {
+  max-width: 34rem;
+  margin: 1.2rem auto 0;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  font-weight: 300;
+  color: rgba(184, 185, 189, 0.72);
+}
+
+.venture-brochure-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+  margin-top: 3rem;
+}
+
+.venture-brochure-item {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 1px solid rgba(184, 156, 94, 0.22);
+  background: rgba(241, 241, 239, 0.03);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color 300ms ease,
+    transform 300ms ease,
+    background 300ms ease;
+}
+
+.venture-brochure-item:hover,
+.venture-brochure-item:focus-visible {
+  border-color: rgba(184, 156, 94, 0.5);
+  background: rgba(241, 241, 239, 0.05);
+  transform: translateY(-3px);
+}
+
+.venture-brochure-item img {
+  width: 100%;
+  height: auto;
+}
+
+.venture-brochure-caption {
+  padding: 0.85rem 1rem 1rem;
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted-silver);
+}
+
+.venture-brochure-hint {
+  margin-top: 1.6rem;
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(143, 146, 152, 0.72);
+}
+
+.venture-brochure-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(39, 39, 39, 0.94);
+  backdrop-filter: blur(6px);
+}
+
+.venture-brochure-lightbox-image {
+  max-width: min(34rem, 100%);
+  max-height: calc(100vh - 6rem);
+  width: auto;
+  height: auto;
+  border: 1px solid rgba(184, 156, 94, 0.28);
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.45);
+}
+
+.venture-brochure-close {
+  position: absolute;
+  top: 1.5rem;
+  right: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid rgba(184, 156, 94, 0.35);
+  background: transparent;
+  color: var(--soft-white);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.65rem 1rem;
+  transition:
+    border-color 300ms ease,
+    color 300ms ease;
+}
+
+.venture-brochure-close:hover,
+.venture-brochure-close:focus-visible {
+  border-color: var(--deep-gold);
+  color: var(--deep-gold);
+}
+
+.venture-page-legal {
+  padding: clamp(3rem, 6vw, 4.5rem) 0;
+  border-top: 1px solid rgba(143, 146, 152, 0.18);
+}
+
+.venture-page-legal-copy {
+  max-width: 42rem;
+  margin: 1.2rem auto 0;
+  font-size: 0.78rem;
+  line-height: 1.8;
+  font-weight: 300;
+  color: rgba(184, 185, 189, 0.62);
+  text-align: center;
+}
+
+.venture-page-proposal {
+  margin-top: 1.4rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted-silver);
+  text-align: center;
+}
+
 .fade-up {
   opacity: 0;
   transform: translateY(10px);
@@ -788,7 +1040,9 @@ h3 {
   }
 
   .split,
-  .contact-grid {
+  .contact-grid,
+  .venture-page-grid,
+  .venture-brochure-gallery {
     grid-template-columns: 1fr;
   }
 
